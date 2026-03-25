@@ -1,0 +1,17 @@
+# Dépendances
+node_modules/
+
+# Fichiers de configuration sensibles
+.env
+.env.local
+.env.*.local
+
+# Fichiers de données 
+data/recruitment.json
+data/settings.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+

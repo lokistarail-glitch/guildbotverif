@@ -1,0 +1,15 @@
+{
+  "name": "guild-recruitment-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord dédié au système de recrutement de guilde (Where Winds Meet).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1"
+  }
+}
+
